@@ -1,4 +1,4 @@
-# pitch-deck-structure
+# deck-skeleton
 
 [English version](README.md) · [MIT](LICENSE)
 
@@ -11,11 +11,11 @@
 Как плагин — два шага. Подключение маркетплейса само по себе плагин не устанавливает.
 
 ```bash
-/plugin marketplace add AdiletBatyrbayev0520/Pitch-deck-structure
+/plugin marketplace add AdiletBatyrbayev0520/deck-skeleton
 ```
 
 ```bash
-/plugin install pitch-deck-structure@pitch-deck-structure
+/plugin install deck-skeleton@deck-skeleton
 ```
 
 Формат — `имя-плагина@имя-маркетплейса`; здесь это одно и то же слово. Голая команда `/plugin` открывает менеджер, если удобнее ставить из списка.
@@ -23,8 +23,8 @@
 Или скопировать скилл напрямую — один шаг, без маркетплейса:
 
 ```bash
-git clone https://github.com/AdiletBatyrbayev0520/Pitch-deck-structure.git
-cp -r Pitch-deck-structure/skills/pitch-deck-structure ~/.claude/skills/
+git clone https://github.com/AdiletBatyrbayev0520/deck-skeleton.git
+cp -r deck-skeleton/skills/deck-skeleton ~/.claude/skills/
 ```
 
 ## Использование
@@ -34,10 +34,10 @@ cp -r Pitch-deck-structure/skills/pitch-deck-structure ~/.claude/skills/
 Установленный как плагин, скилл лежит в неймспейсе `плагин:скилл`:
 
 ```
-/pitch-deck-structure:pitch-deck-structure дек под seed, у нас 200 юзеров и 4 платящих
+/deck-skeleton:deck-skeleton дек под seed, у нас 200 юзеров и 4 платящих
 ```
 
-Скопированный в `~/.claude/skills/` — просто `/pitch-deck-structure`.
+Скопированный в `~/.claude/skills/` — просто `/deck-skeleton`.
 
 Дальше скилл:
 
@@ -82,12 +82,12 @@ cp -r Pitch-deck-structure/skills/pitch-deck-structure ~/.claude/skills/
 - Спрятанные слабые места → слайд «что пока не работает» с планом. Аудитория их всё равно найдёт.
 - Нет финального запроса → на последнем слайде сумма или помощь и на что именно.
 
-Полная таблица: `skills/pitch-deck-structure/references/common/anti-patterns.md`.
+Полная таблица: `skills/deck-skeleton/references/common/anti-patterns.md`.
 
 ## Структура
 
 ```
-skills/pitch-deck-structure/
+skills/deck-skeleton/
 ├── SKILL.md                      процесс, читать первым
 └── references/
     ├── common/                   читается всегда
@@ -117,7 +117,7 @@ Progressive disclosure: `SKILL.md` плюс два референсных фай
 
 ## Если не работает
 
-**`/pit` не находит команду.** Маркетплейс подключён, но плагин не установлен — `marketplace add` только регистрирует источник. Выполните `/plugin install pitch-deck-structure@pitch-deck-structure`, затем `/reload-plugins`.
+**`/pit` не находит команду.** Маркетплейс подключён, но плагин не установлен — `marketplace add` только регистрирует источник. Выполните `/plugin install deck-skeleton@deck-skeleton`, затем `/reload-plugins`.
 
 **`/reload-plugins` показывает лишние плагины.** Он считает всё загруженное, а не только этот. Проверьте установку голой командой `/plugin`.
 

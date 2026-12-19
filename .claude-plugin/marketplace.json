@@ -1,11 +1,11 @@
 {
-  "name": "pitch-deck-structure",
+  "name": "deck-skeleton",
   "owner": {
     "name": "Adilet Batyrbayev"
   },
   "plugins": [
     {
-      "name": "pitch-deck-structure",
+      "name": "deck-skeleton",
       "source": "./",
       "description": "Structures a pitch deck from your stage, audience and evidence - not from a template."
     }

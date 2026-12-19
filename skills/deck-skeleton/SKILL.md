@@ -1,5 +1,5 @@
 ---
-name: "pitch-deck-structure"
+name: "deck-skeleton"
 description: "Use when the user asks to make a presentation, pitch, deck or talk: clarify audience, goal, project stage and evidence first, then structure the deck by stage and audience with proven best practices."
 ---
 

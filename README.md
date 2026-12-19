@@ -1,4 +1,4 @@
-# pitch-deck-structure
+# deck-skeleton
 
 [Русская версия](README.ru.md) · [MIT](LICENSE)
 
@@ -11,11 +11,11 @@ The structure is derived from three answers: **who is listening**, **what you wa
 As a plugin — two steps. Registering the marketplace does not install the plugin.
 
 ```bash
-/plugin marketplace add AdiletBatyrbayev0520/Pitch-deck-structure
+/plugin marketplace add AdiletBatyrbayev0520/deck-skeleton
 ```
 
 ```bash
-/plugin install pitch-deck-structure@pitch-deck-structure
+/plugin install deck-skeleton@deck-skeleton
 ```
 
 The form is `plugin-name@marketplace-name`; both are the same word here. Running bare `/plugin` opens the manager if you'd rather install from the list.
@@ -23,8 +23,8 @@ The form is `plugin-name@marketplace-name`; both are the same word here. Running
 Or copy the skill directly — one step, no marketplace:
 
 ```bash
-git clone https://github.com/AdiletBatyrbayev0520/Pitch-deck-structure.git
-cp -r Pitch-deck-structure/skills/pitch-deck-structure ~/.claude/skills/
+git clone https://github.com/AdiletBatyrbayev0520/deck-skeleton.git
+cp -r deck-skeleton/skills/deck-skeleton ~/.claude/skills/
 ```
 
 ## Usage
@@ -34,10 +34,10 @@ Invoke it by name, or just ask for a deck — the description triggers on presen
 Installed as a plugin, the skill is namespaced `plugin:skill`:
 
 ```
-/pitch-deck-structure:pitch-deck-structure seed round deck, we have 200 users and 4 paying
+/deck-skeleton:deck-skeleton seed round deck, we have 200 users and 4 paying
 ```
 
-Copied into `~/.claude/skills/`, it is simply `/pitch-deck-structure`.
+Copied into `~/.claude/skills/`, it is simply `/deck-skeleton`.
 
 The skill then:
 
@@ -82,12 +82,12 @@ Their pain → our answer → proof from similar clients → how it works → sa
 - Hidden weak spots → a "what doesn't work yet" slide with a plan. The audience finds them anyway.
 - No final ask → last slide states the amount or the help, and what it is for.
 
-Full table: `skills/pitch-deck-structure/references/common/anti-patterns.md`.
+Full table: `skills/deck-skeleton/references/common/anti-patterns.md`.
 
 ## Structure
 
 ```
-skills/pitch-deck-structure/
+skills/deck-skeleton/
 ├── SKILL.md                      process, read first
 └── references/
     ├── common/                   always read
@@ -117,7 +117,7 @@ Stages follow the same shape in `references/stages/`, stating what we prove, the
 
 ## Troubleshooting
 
-**`/pit` matches no command.** You added the marketplace but did not install the plugin — `marketplace add` only registers the source. Run `/plugin install pitch-deck-structure@pitch-deck-structure`, then `/reload-plugins`.
+**`/pit` matches no command.** You added the marketplace but did not install the plugin — `marketplace add` only registers the source. Run `/plugin install deck-skeleton@deck-skeleton`, then `/reload-plugins`.
 
 **`/reload-plugins` reports plugins you did not expect.** It counts everything loaded, not just this one. Check the install landed with bare `/plugin`.
 
