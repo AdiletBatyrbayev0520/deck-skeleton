@@ -16,7 +16,7 @@
 ## Techniques
 - **Running example** for lectures and explanations: one product taken through all stages/cases. It is remembered better than abstract diagrams.
 - Keep recurring elements (stage indicator, footer) in the same places.
-- Every slide has speaker notes: what to say, where to involve the audience, what questions to ask.
+- Every slide has speaker notes. Speaker notes are the user's own speech: the exact words they say aloud, in the first person, in the language of the deck. No advice and no descriptions of what to talk about; tips on the demo and delivery go in the reply.
 - The deck itself must follow its own rules.
 - Timing ≈ 1–1.5 min per slide; in the reply, state what to cut first.
 
