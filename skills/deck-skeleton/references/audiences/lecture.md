@@ -5,5 +5,5 @@
 **Key point:**
 - One running example through all the cases.
 - A one-slide cheat sheet that people can photograph.
-- Interaction in the speaker notes: questions to the audience, "take your own project through the decision tree".
+- Interaction in the speaker notes, written as the exact words spoken aloud: the question to the audience itself (e.g. "Hands up: who has already shown a deck to investors?"), "Now take your own project through this decision tree".
 - The lecture follows its own rules.
