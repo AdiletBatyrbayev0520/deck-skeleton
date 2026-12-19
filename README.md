@@ -8,13 +8,19 @@ The structure is derived from three answers: **who is listening**, **what you wa
 
 ## Install
 
-As a plugin marketplace:
+As a plugin — two steps. Registering the marketplace does not install the plugin.
 
 ```bash
 /plugin marketplace add AdiletBatyrbayev0520/Pitch-deck-structure
 ```
 
-Or copy the skill directly:
+```bash
+/plugin install pitch-deck-structure@pitch-deck-structure
+```
+
+The form is `plugin-name@marketplace-name`; both are the same word here. Running bare `/plugin` opens the manager if you'd rather install from the list.
+
+Or copy the skill directly — one step, no marketplace:
 
 ```bash
 git clone https://github.com/AdiletBatyrbayev0520/Pitch-deck-structure.git
@@ -25,9 +31,13 @@ cp -r Pitch-deck-structure/skills/pitch-deck-structure ~/.claude/skills/
 
 Invoke it by name, or just ask for a deck — the description triggers on presentation, pitch, deck and talk requests.
 
+Installed as a plugin, the skill is namespaced `plugin:skill`:
+
 ```
-/pitch-deck-structure seed round deck, we have 200 users and 4 paying
+/pitch-deck-structure:pitch-deck-structure seed round deck, we have 200 users and 4 paying
 ```
+
+Copied into `~/.claude/skills/`, it is simply `/pitch-deck-structure`.
 
 The skill then:
 
@@ -104,6 +114,14 @@ To add an audience, create `references/audiences/<name>.md` and list it in `SKIL
 - **Prepare / Tip:** optional; the uncomfortable questions or a stage trick.
 
 Stages follow the same shape in `references/stages/`, stating what we prove, the risk being removed, the key slide, the format, the ask, a six-point structure and stage specifics. Keep every file under ~20 lines — these are loaded into context, so length costs.
+
+## Troubleshooting
+
+**`/pit` matches no command.** You added the marketplace but did not install the plugin — `marketplace add` only registers the source. Run `/plugin install pitch-deck-structure@pitch-deck-structure`, then `/reload-plugins`.
+
+**`/reload-plugins` reports plugins you did not expect.** It counts everything loaded, not just this one. Check the install landed with bare `/plugin`.
+
+**The skill loads but never fires on its own.** It triggers on presentation, pitch, deck and talk requests. Ask for a deck in those words, or call it by its namespaced slash command.
 
 ## License
 
